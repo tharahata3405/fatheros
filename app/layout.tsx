@@ -9,7 +9,7 @@ const GTM_ID = "GTM-587P7PFM";
 export const metadata: Metadata = {
   metadataBase: new URL("https://tharahata3405.github.io/fatheros/"),
   alternates: {
-    canonical: "https://tharahata3405.github.io/fatheros/",
+    canonical: "https://father-os.com/",
   },
   title: "父親OS｜はらはた敏之｜父親と家族を再接続する",
   description:
