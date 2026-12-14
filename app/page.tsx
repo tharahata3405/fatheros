@@ -71,7 +71,7 @@ export default function Home() {
       </section>
 
       <figure className="photo-band">
-        <img src={asset("/child-watching-printer.webp")} alt="3Dプリンターで作品ができるのを見守る子どもの後ろ姿" loading="lazy" />
+        <img src={asset("/making-table.webp")} alt="窓辺のテーブルに並ぶ3Dプリンターの猫と家の模型、子どもの絵と木工の道具" loading="lazy" />
         <figcaption><span>「作ってみたい」の隣に、座ってみる。</span>子どものひらめきに、父親が寄り添う時間。</figcaption>
       </figure>
 

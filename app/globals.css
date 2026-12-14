@@ -1272,3 +1272,18 @@ footer { background: #2f5c82; }
 @media (max-width: 760px) {
   .hero-plain { font-size: 17px; }
 }
+
+/* Photo band crop fix (2026-12-15): keep the child in frame */
+.photo-band img {
+  max-width: 840px;
+  margin-inline: auto;
+  height: clamp(340px, 54vw, 540px);
+  object-position: center 46%;
+}
+
+/* Photo band: landscape image, back to wide frame (2026-12-15) */
+.photo-band img {
+  max-width: none;
+  height: clamp(300px, 44vw, 480px);
+  object-position: center 42%;
+}
