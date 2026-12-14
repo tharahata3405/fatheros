@@ -7,7 +7,7 @@ import "./globals.css";
 const GTM_ID = "GTM-587P7PFM";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://tharahata3405.github.io/fatheros/"),
+  metadataBase: new URL("https://father-os.com/"),
   alternates: {
     canonical: "https://father-os.com/",
   },
