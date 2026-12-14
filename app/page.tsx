@@ -70,6 +70,11 @@ export default function Home() {
         <div className="hero-marker" aria-hidden="true"><span>01</span><i /></div>
       </section>
 
+      <figure className="photo-band">
+        <img src={asset("/child-watching-printer.webp")} alt="3Dプリンターで作品ができるのを見守る子どもの後ろ姿" loading="lazy" />
+        <figcaption><span>「作ってみたい」の隣に、座ってみる。</span>子どものひらめきに、父親が寄り添う時間。</figcaption>
+      </figure>
+
       <section className="definition section-shell" id="father-os" aria-labelledby="definition-title">
         <p className="section-number">01 / FATHER OS</p>
         <h2 id="definition-title">父親OSとは、<br />父親として持っている<br className="mobile-only" />「当たり前」。</h2>
