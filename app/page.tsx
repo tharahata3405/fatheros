@@ -53,6 +53,7 @@ export default function Home() {
           <p className="eyebrow">FATHER OS / QUIET UPDATE</p>
           <h1 id="hero-title"><span>父親OSを、</span><br /><span>更新する。</span></h1>
           <p className="hero-subcopy">家族が変われば、<br />父親としての「当たり前」も変わっていい。</p>
+          <p className="hero-plain">お父さんと家族が、もっと仲良くなるための<br />考え方と、親子ものづくりのサイトです。</p>
           <p className="hero-note">ものづくりと発信を通して、<br />父親と家族の関係を考える活動をしています。</p>
           <div className="hero-actions"><a className="scroll-link" href="#father-os">父親OSとは？ <span aria-hidden="true">↓</span></a><a className="hero-diagnosis" href="#diagnosis">父親OS診断を試す</a></div>
         </div>
@@ -198,6 +199,7 @@ export default function Home() {
       <section className="entrances section-shell" aria-labelledby="entrances-title">
         <p className="section-number">11 / ENTRANCES</p><h2 id="entrances-title">どこから始めても、<br />構いません。</h2>
         <div className="entrance-grid"><a href="#books"><span>父親OSを知る</span><strong>電子書籍・記事</strong><small>読む →</small></a><a href="#diagnosis"><span>自分を見る</span><strong>父親OS診断</strong><small>試す →</small></a><a href="#making"><span>親子でつくる</span><strong>3Dプリンター・作品</strong><small>見る →</small></a><a href="#social"><span>日々の考えを読む</span><strong>SNS・note・Substack</strong><small>発信を見る →</small></a></div>
+        <a className="mayonaka-band" href="https://open.substack.com/pub/harahatatoshiyuki" target="_blank" rel="noreferrer"><span className="mayonaka-label">夜の配信</span><span className="mayonaka-text">夜はSubstack「マヨナカ配信」で。朝のこのサイトも、夜の配信も、同じお父さんのものです。</span><span className="mayonaka-arrow" aria-hidden="true">→</span></a>
       </section>
 
       <section className="diagnosis section-shell" id="diagnosis" aria-labelledby="diagnosis-title">
