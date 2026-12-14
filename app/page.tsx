@@ -1,5 +1,5 @@
 const fatherOsParts = ["考え方", "判断", "反応", "父親像"];
-const asset = (path: string) => `/fatheros${path}`;
+const asset = (path: string) => path;
 
 const assumptions = [
   ["01", "相談されたら、答えを出す。", "家族のためを思って、すぐ解決策を考える。"],
