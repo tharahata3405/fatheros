@@ -57,16 +57,6 @@ export default function Home() {
           <p className="hero-note">ものづくりと発信を通して、<br />父親と家族の関係を考える活動をしています。</p>
           <div className="hero-actions"><a className="scroll-link" href="#father-os">父親OSとは？ <span aria-hidden="true">↓</span></a><a className="hero-diagnosis" href="#diagnosis">父親OS診断を試す</a></div>
         </div>
-        <figure className="hero-symbol">
-          <img
-            src={asset("/hero-cat-from-drawing.webp")}
-            alt="子どもが描いた猫の絵と、その絵から作った3D作品"
-            width="1080"
-            height="1120"
-            fetchPriority="high"
-          />
-          <figcaption><span>子どもの絵を、3Dプリンターで形にしました。</span>一枚の絵が、手で触れられる形になる。</figcaption>
-        </figure>
         <div className="hero-marker" aria-hidden="true"><span>01</span><i /></div>
       </section>
 
