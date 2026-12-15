@@ -1,6 +1,14 @@
 export const metadata = {
   title: "プライバシーポリシー｜父親OS",
   description: "father-os.com のプライバシーポリシーです。",
+  alternates: {
+    canonical: "https://father-os.com/privacy/",
+  },
+  openGraph: {
+    title: "プライバシーポリシー｜父親OS",
+    description: "father-os.com のプライバシーポリシーです。",
+    url: "https://father-os.com/privacy/",
+  },
 };
 
 export default function PrivacyPage() {
@@ -15,7 +23,7 @@ export default function PrivacyPage() {
       <h2>外部サイトへのリンクについて</h2>
       <p>本サイトからリンクしている外部サイト（note、Substack、各種SNS、電子書籍の販売ページなど）での情報の取り扱いは、各サイトのプライバシーポリシーをご確認ください。</p>
       <h2>お問い合わせ</h2>
-      <p>本サイトに関するお問い合わせは、フッターに掲載している各SNSからご連絡ください。</p>
+      <p>本サイトに関するお問い合わせは、<a href="https://forms.gle/6SGdRtHH89pzovg1A" target="_blank" rel="noreferrer">お問い合わせフォーム</a>からご連絡ください。</p>
       <p style={{ marginTop: 40 }}><a href="/">← トップへ戻る</a></p>
     </main>
   );

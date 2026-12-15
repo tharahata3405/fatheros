@@ -229,7 +229,7 @@ export default function Home() {
       <footer id="social">
         <div className="footer-brand"><strong>はらはた敏之</strong><p>ものづくりを通して、父親を家族と再接続する。</p></div>
         <nav aria-label="SNSリンク">{socialLinks.map(([label, href]) => <a href={href} target="_blank" rel="noreferrer" key={label}>{label}</a>)}</nav>
-        <div className="footer-meta"><a href="/privacy/">プライバシーポリシー</a><small>© 2026 TOSHIYUKI HARAHATA</small></div>
+        <div className="footer-meta"><a href="https://forms.gle/6SGdRtHH89pzovg1A" target="_blank" rel="noreferrer">お問い合わせ</a><a href="/privacy/">プライバシーポリシー</a><small>© 2026 TOSHIYUKI HARAHATA</small></div>
       </footer>
     </main>
   );
