@@ -1371,3 +1371,11 @@ footer { background: #2f5c82; }
 .hero {
   background-image: linear-gradient(90deg, rgba(255,255,255,.82) 0%, rgba(245,250,255,.62) 50%, rgba(240,248,255,.25) 100%), url("/hero-bg.webp");
 }
+
+/* 2026-12-15 スマホ表示修正：背景を右寄せし猫と家を見せる、上は白く下は薄く */
+@media (max-width: 720px) {
+  .hero {
+    background-image: linear-gradient(rgba(255,255,255,.88) 0%, rgba(245,250,255,.72) 55%, rgba(240,248,255,.38) 100%), url("/hero-bg.webp");
+    background-position: 78% center;
+  }
+}
