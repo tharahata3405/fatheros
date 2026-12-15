@@ -65,9 +65,32 @@ export default function Home() {
             height="1120"
             fetchPriority="high"
           />
-          <figcaption><span>親子でつくる、小さなきっかけ。</span>一枚の絵が、手で触れられる形になる。</figcaption>
+          <figcaption><span>子どもの絵を、3Dプリンターで形にしました。</span>一枚の絵が、手で触れられる形になる。</figcaption>
         </figure>
         <div className="hero-marker" aria-hidden="true"><span>01</span><i /></div>
+      </section>
+
+      <section className="guide section-shell" aria-labelledby="guide-title">
+        <p className="section-number">START HERE</p>
+        <h2 id="guide-title">父親OSで、すること。</h2>
+        <p className="guide-lead">父親OSとは、お父さんの心の中にある「当たり前」のこと。<br />たとえば、こんなときに見直すきっかけになります。</p>
+        <ul className="guide-worries">
+          <li><strong>子どもと何を話せばいいか分からない</strong><span>今日5分：「今日いちばん笑ったことは？」と聞いて、答えを最後まで聞く。</span></li>
+          <li><strong>つい、すぐ怒ってしまう</strong><span>今日5分：怒りそうになったら少し離れて、水を飲んで息を整える。言いすぎたら「さっきは言いすぎた、ごめんね」と伝える。</span></li>
+          <li><strong>休みの日に何をして遊べばいいか分からない</strong><span>今日5分：「何して遊びたい？」と子どもに選んでもらう。紙や木の工作でも大丈夫です。</span></li>
+        </ul>
+        <ol className="guide-steps">
+          <li><span className="guide-num">1</span><strong>診断で気づく</strong><p>7問の診断で、自分の「当たり前」に気づく。</p></li>
+          <li><span className="guide-num">2</span><strong>子どもと話す・いっしょに作る</strong><p>話したり、ものづくりをしたりして、つながり直す。</p></li>
+          <li><span className="guide-num">3</span><strong>また見直す</strong><p>家族に合わせて、父親としての当たり前を更新する。</p></li>
+        </ol>
+        <div className="guide-cards">
+          <a href="#diagnosis"><span>まず試す</span><strong>父親OS診断</strong><small>7問・約3分 →</small></a>
+          <a href="#books"><span>考え方を読む</span><strong>電子書籍</strong><small>13冊 →</small></a>
+          <a href="#social"><span>日々の読みもの</span><strong>note・Substack</strong><small>発信を見る →</small></a>
+          <a href="https://open.substack.com/pub/harahatatoshiyuki" target="_blank" rel="noreferrer"><span>夜の配信</span><strong>マヨナカ配信</strong><small>Substackへ →</small></a>
+        </div>
+        <p className="guide-note">ものづくりは、子どもの絵を形にすることから。3Dプリンターがなくても、木や紙の工作から始められます。小さな子は、隣で見ているところからで大丈夫です。話したくない日、作りたくない日は、子どもが断っても大丈夫です。子どもの絵や話を発信に使うときは、先に本人にも聞いてみてください。</p>
       </section>
 
       <figure className="photo-band">
@@ -208,7 +231,7 @@ export default function Home() {
       </section>
 
       <section className="diagnosis section-shell" id="diagnosis" aria-labelledby="diagnosis-title">
-        <p className="section-number">12 / SELF OBSERVATION</p><h2 id="diagnosis-title">今の自分の「当たり前」を、<br />少し見てみる。</h2><p>良い父親・悪い父親を判定するものではありません。<br />人格を決めるものでもありません。</p><p>今の自分の反応や考え方を、<br />一度外から眺めるための自己理解ツールです。</p><a className="diagnosis-button" href="https://sensational-faloodeh-692d06.netlify.app/" target="_blank" rel="noreferrer">父親OS診断を試す <span aria-hidden="true">↗</span></a>
+        <p className="section-number">12 / SELF OBSERVATION</p><h2 id="diagnosis-title">今の自分の「当たり前」を、<br />少し見てみる。</h2><p>良い父親・悪い父親を判定するものではありません。<br />人格を決めるものでもありません。</p><p>今の自分の反応や考え方を、<br />一度外から眺めるための自己理解ツールです。</p><p>診断のあとは、LINEに登録しなくても大丈夫です。今日すること1つだけ決めてみてください。たとえば「今日いちばん笑ったことを聞く」でも十分です。</p><a className="diagnosis-button" href="https://sensational-faloodeh-692d06.netlify.app/" target="_blank" rel="noreferrer">父親OS診断を試す <span aria-hidden="true">↗</span></a>
       </section>
 
       <section className="closing" aria-labelledby="closing-title">

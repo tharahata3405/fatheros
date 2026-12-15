@@ -1287,3 +1287,82 @@ footer { background: #2f5c82; }
   height: clamp(300px, 44vw, 480px);
   object-position: center 42%;
 }
+
+/* Guide section after hero (2026-12-15) */
+.guide { padding-top: 72px; padding-bottom: 24px; }
+.guide-steps {
+  list-style: none; margin: 40px 0 0; padding: 0;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px;
+}
+.guide-steps li {
+  position: relative; padding: 30px 24px 24px;
+  background: var(--surface); border: 1px solid var(--line);
+  border-top: 3px solid #9cc8e4; border-radius: var(--radius);
+  box-shadow: 0 14px 34px rgba(47,92,130,.10);
+}
+.guide-num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 38px; height: 38px; margin-bottom: 16px; border-radius: 50%;
+  background: linear-gradient(135deg, #e8b96a, #c98f3a);
+  color: #2a1e08; font-weight: 700; font-size: 17px;
+}
+.guide-steps strong { display: block; font-size: 19px; line-height: 1.6; }
+.guide-steps p { margin-top: 8px; color: var(--muted); font-size: 15.5px; line-height: 1.85; }
+.guide-cards {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 18px;
+}
+.guide-cards a {
+  position: relative; min-height: 150px; padding: 24px;
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--radius); box-shadow: var(--shadow);
+}
+.guide-cards span { display: block; color: #9a671d; font-size: 13px; font-weight: 700; letter-spacing: .06em; }
+.guide-cards strong { display: block; margin-top: 22px; font-size: 20px; }
+.guide-cards small { position: absolute; left: 24px; bottom: 20px; color: var(--accent-deep); font-size: 13.5px; font-weight: 700; }
+@media (max-width: 900px) {
+  .guide-cards { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 760px) {
+  .guide { padding-top: 52px; }
+  .guide-steps { grid-template-columns: 1fr; gap: 14px; }
+  .guide-cards a { min-height: 132px; padding: 20px; }
+  .guide-cards small { left: 20px; }
+}
+
+/* Guide lead, worries, note (2026-12-15) */
+.guide-lead { margin-top: 22px; font-size: 17.5px; line-height: 1.95; color: var(--ink-soft); max-width: 720px; }
+.guide-worries {
+  list-style: none; margin: 26px 0 0; padding: 0;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px;
+}
+.guide-worries li {
+  padding: 18px 20px; border-radius: var(--radius);
+  background: var(--warm-soft); border: 1px solid rgba(201,143,58,.35);
+  color: #6d4c12; font-size: 15.5px; line-height: 1.8;
+}
+.guide-worries strong { display: block; font-weight: 700; }
+.guide-worries span { display: block; margin-top: 8px; color: var(--ink-soft); }
+.guide-safety {
+  margin-top: 18px; padding: 16px 20px; max-width: 860px;
+  border-radius: var(--radius); border: 1px solid rgba(47,92,130,.28);
+  background: rgba(232,244,251,.72); color: var(--ink-soft);
+  font-size: 15.5px; line-height: 1.9;
+}
+.guide-safety a { color: var(--accent-deep); font-weight: 700; text-decoration: underline; }
+@media (max-width: 760px) {
+  .guide-worries { grid-template-columns: 1fr; }
+}
+.guide-note { margin-top: 22px; color: var(--muted); font-size: 15.5px; line-height: 1.9; max-width: 760px; }
+
+/* 2026-12-15 背景写真：ヒーローに窓辺テーブルの生成画像を敷く */
+.hero {
+  background-image: linear-gradient(90deg, rgba(255,255,255,.88) 0%, rgba(245,250,255,.78) 45%, rgba(240,248,255,.45) 100%), url("/hero-bg.webp");
+  background-size: cover;
+  background-position: center right;
+}
+@media (max-width: 720px) {
+  .hero {
+    background-image: linear-gradient(rgba(255,255,255,.86), rgba(245,250,255,.82)), url("/hero-bg.webp");
+    background-position: center;
+  }
+}
