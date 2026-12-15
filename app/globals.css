@@ -1379,3 +1379,10 @@ footer { background: #2f5c82; }
     background-position: 78% center;
   }
 }
+
+/* 2026-12-15 マヨナカ配信カード削除に合わせ、案内入口カードを3列に（公開判断待ち） */
+.guide-cards { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 900px) {
+  .guide-cards { grid-template-columns: 1fr 1fr; }
+  .guide-cards a:last-child { grid-column: span 2; }
+}

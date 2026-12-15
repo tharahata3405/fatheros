@@ -219,7 +219,7 @@ export default function Home() {
       </section>
 
       <section className="diagnosis section-shell" id="diagnosis" aria-labelledby="diagnosis-title">
-        <p className="section-number">12 / SELF OBSERVATION</p><h2 id="diagnosis-title">今の自分の「当たり前」を、<br />少し見てみる。</h2><p>良い父親・悪い父親を判定するものではありません。<br />人格を決めるものでもありません。</p><p>今の自分の反応や考え方を、<br />一度外から眺めるための自己理解ツールです。</p><p>診断のあとは、LINEに登録しなくても大丈夫です。今日すること1つだけ決めてみてください。たとえば「今日いちばん笑ったことを聞く」でも十分です。</p><a className="diagnosis-button" href="https://sensational-faloodeh-692d06.netlify.app/" target="_blank" rel="noreferrer">父親OS診断を試す <span aria-hidden="true">↗</span></a>
+        <p className="section-number">12 / SELF OBSERVATION</p><h2 id="diagnosis-title">今の自分の「当たり前」を、<br />少し見てみる。</h2><p>良い父親・悪い父親を判定するものではありません。<br />人格を決めるものでもありません。</p><p>今の自分の反応や考え方を、<br />一度外から眺めるための自己理解ツールです。</p><p>診断の結果の続きは、LINEに登録すると届きます。登録しなくても大丈夫です。その場合は、今日すること1つだけ決めてみてください。たとえば「今日いちばん笑ったことを聞く」でも十分です。</p><a className="diagnosis-button" href="https://sensational-faloodeh-692d06.netlify.app/" target="_blank" rel="noreferrer">父親OS診断を試す <span aria-hidden="true">↗</span></a>
       </section>
 
       <section className="closing" aria-labelledby="closing-title">
@@ -229,7 +229,7 @@ export default function Home() {
       <footer id="social">
         <div className="footer-brand"><strong>はらはた敏之</strong><p>ものづくりを通して、父親を家族と再接続する。</p></div>
         <nav aria-label="SNSリンク">{socialLinks.map(([label, href]) => <a href={href} target="_blank" rel="noreferrer" key={label}>{label}</a>)}</nav>
-        <div className="footer-meta"><span>お問い合わせ（準備中）</span><span>プライバシーポリシー（準備中）</span><small>© 2026 TOSHIYUKI HARAHATA</small></div>
+        <div className="footer-meta"><a href="/privacy/">プライバシーポリシー</a><small>© 2026 TOSHIYUKI HARAHATA</small></div>
       </footer>
     </main>
   );
