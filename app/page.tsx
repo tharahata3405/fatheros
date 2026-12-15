@@ -78,7 +78,6 @@ export default function Home() {
           <a href="#diagnosis"><span>まず試す</span><strong>父親OS診断</strong><small>7問・約3分 →</small></a>
           <a href="#books"><span>考え方を読む</span><strong>電子書籍</strong><small>13冊 →</small></a>
           <a href="#social"><span>日々の読みもの</span><strong>note・Substack</strong><small>発信を見る →</small></a>
-          <a href="https://open.substack.com/pub/harahatatoshiyuki" target="_blank" rel="noreferrer"><span>夜の配信</span><strong>マヨナカ配信</strong><small>Substackへ →</small></a>
         </div>
         <p className="guide-note">ものづくりは、子どもの絵を形にすることから。3Dプリンターがなくても、木や紙の工作から始められます。小さな子は、隣で見ているところからで大丈夫です。話したくない日、作りたくない日は、子どもが断っても大丈夫です。子どもの絵や話を発信に使うときは、先に本人にも聞いてみてください。</p>
       </section>
@@ -217,7 +216,6 @@ export default function Home() {
       <section className="entrances section-shell" aria-labelledby="entrances-title">
         <p className="section-number">11 / ENTRANCES</p><h2 id="entrances-title">どこから始めても、<br />構いません。</h2>
         <div className="entrance-grid"><a href="#books"><span>父親OSを知る</span><strong>電子書籍・記事</strong><small>読む →</small></a><a href="#diagnosis"><span>自分を見る</span><strong>父親OS診断</strong><small>試す →</small></a><a href="#making"><span>親子でつくる</span><strong>3Dプリンター・作品</strong><small>見る →</small></a><a href="#social"><span>日々の考えを読む</span><strong>SNS・note・Substack</strong><small>発信を見る →</small></a></div>
-        <a className="mayonaka-band" href="https://open.substack.com/pub/harahatatoshiyuki" target="_blank" rel="noreferrer"><span className="mayonaka-label">夜の配信</span><span className="mayonaka-text">夜はSubstack「マヨナカ配信」で。朝のこのサイトも、夜の配信も、同じお父さんのものです。</span><span className="mayonaka-arrow" aria-hidden="true">→</span></a>
       </section>
 
       <section className="diagnosis section-shell" id="diagnosis" aria-labelledby="diagnosis-title">
