@@ -1386,3 +1386,9 @@ footer { background: #2f5c82; }
   .guide-cards { grid-template-columns: 1fr 1fr; }
   .guide-cards a:last-child { grid-column: span 2; }
 }
+
+/* 2026-12-18 スマホで入口カードの文字が重なる問題の修正：smallの絶対配置をやめ、縦並びにする */
+.guide-cards a, .entrance-grid a { display: flex; flex-direction: column; }
+.guide-cards small, .entrance-grid small {
+  position: static; margin-top: auto; padding-top: 14px;
+}

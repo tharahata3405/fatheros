@@ -213,13 +213,9 @@ export default function Home() {
         <p className="books-note">父親OS、家族、親子ものづくりなど、日々考えてきたことを本として形にしています。</p>
       </section>
 
-      <section className="entrances section-shell" aria-labelledby="entrances-title">
-        <p className="section-number">11 / ENTRANCES</p><h2 id="entrances-title">どこから始めても、<br />構いません。</h2>
-        <div className="entrance-grid"><a href="#books"><span>父親OSを知る</span><strong>電子書籍・記事</strong><small>読む →</small></a><a href="#diagnosis"><span>自分を見る</span><strong>父親OS診断</strong><small>試す →</small></a><a href="#making"><span>親子でつくる</span><strong>3Dプリンター・作品</strong><small>見る →</small></a><a href="#social"><span>日々の考えを読む</span><strong>SNS・note・Substack</strong><small>発信を見る →</small></a></div>
-      </section>
 
       <section className="diagnosis section-shell" id="diagnosis" aria-labelledby="diagnosis-title">
-        <p className="section-number">12 / SELF OBSERVATION</p><h2 id="diagnosis-title">今の自分の「当たり前」を、<br />少し見てみる。</h2><p>良い父親・悪い父親を判定するものではありません。<br />人格を決めるものでもありません。</p><p>今の自分の反応や考え方を、<br />一度外から眺めるための自己理解ツールです。</p><p>診断の結果の続きは、LINEに登録すると届きます。登録しなくても大丈夫です。その場合は、今日すること1つだけ決めてみてください。たとえば「今日いちばん笑ったことを聞く」でも十分です。</p><a className="diagnosis-button" href="https://sensational-faloodeh-692d06.netlify.app/" target="_blank" rel="noreferrer">父親OS診断を試す <span aria-hidden="true">↗</span></a>
+        <p className="section-number">11 / SELF OBSERVATION</p><h2 id="diagnosis-title">今の自分の「当たり前」を、<br />少し見てみる。</h2><p>良い父親・悪い父親を判定するものではありません。<br />人格を決めるものでもありません。</p><p>今の自分の反応や考え方を、<br />一度外から眺めるための自己理解ツールです。</p><p>診断の結果の続きは、LINEに登録すると届きます。登録しなくても大丈夫です。その場合は、今日すること1つだけ決めてみてください。たとえば「今日いちばん笑ったことを聞く」でも十分です。</p><a className="diagnosis-button" href="https://sensational-faloodeh-692d06.netlify.app/" target="_blank" rel="noreferrer">父親OS診断を試す <span aria-hidden="true">↗</span></a>
       </section>
 
       <section className="closing" aria-labelledby="closing-title">
