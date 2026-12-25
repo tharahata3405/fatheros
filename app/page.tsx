@@ -51,11 +51,11 @@ export default function Home() {
       <section className="hero section-shell" aria-labelledby="hero-title">
         <div className="hero-content">
           <p className="eyebrow">FATHER OS / QUIET UPDATE</p>
-          <h1 id="hero-title"><span>父親OSを、</span><br /><span>更新する。</span></h1>
-          <p className="hero-subcopy">家族が変われば、<br />父親としての「当たり前」も変わっていい。</p>
-          <p className="hero-plain">お父さんと家族が、もっと仲良くなるための<br />考え方と、親子ものづくりのサイトです。</p>
-          <p className="hero-note">ものづくりと発信を通して、<br />父親と家族の関係を考える活動をしています。</p>
-          <div className="hero-actions"><a className="scroll-link" href="#father-os">父親OSとは？ <span aria-hidden="true">↓</span></a><a className="hero-diagnosis" href="#diagnosis">父親OS診断を試す</a></div>
+          <h1 id="hero-title"><span>父親は完成しない。</span><br /><span>だからこそ、更新できる。</span></h1>
+          <p className="hero-subcopy"><span className="phrase">子どもの話を聞くと、</span><span className="phrase">つい答えを出したくなる。</span><br /><span className="phrase">そんな自分の「当たり前」に、</span><span className="phrase">気づくところから。</span></p>
+          <p className="hero-plain"><span className="phrase">家族と、もっと仲良くなりたいお父さんへ。</span><br /><span className="phrase">考え方と、親子ものづくりのサイトです。</span></p>
+          <p className="hero-note">正解はありません。今の家族に合う選び方を、少しずつ見つけていく活動です。</p>
+          <div className="hero-actions"><a className="scroll-link" href="#father-os">父親OSとは？ <span aria-hidden="true">↓</span></a><a className="hero-diagnosis" href="#diagnosis">診断の説明を見る</a></div>
         </div>
         <div className="hero-marker" aria-hidden="true"><span>01</span><i /></div>
       </section>
@@ -63,16 +63,16 @@ export default function Home() {
       <section className="guide section-shell" aria-labelledby="guide-title">
         <p className="section-number">START HERE</p>
         <h2 id="guide-title">父親OSで、すること。</h2>
-        <p className="guide-lead">父親OSとは、お父さんの心の中にある「当たり前」のこと。<br />たとえば、こんなときに見直すきっかけになります。</p>
+        <p className="guide-lead">父親OSとは、お父さんの心の中にある「当たり前」のこと。たとえば、こんな日に見直すきっかけになります。</p>
         <ul className="guide-worries">
-          <li><strong>子どもと何を話せばいいか分からない</strong><span>今日5分：「今日いちばん笑ったことは？」と聞いて、答えを最後まで聞く。</span></li>
-          <li><strong>つい、すぐ怒ってしまう</strong><span>今日5分：怒りそうになったら少し離れて、水を飲んで息を整える。言いすぎたら「さっきは言いすぎた、ごめんね」と伝える。</span></li>
-          <li><strong>休みの日に何をして遊べばいいか分からない</strong><span>今日5分：「何して遊びたい？」と子どもに選んでもらう。紙や木の工作でも大丈夫です。</span></li>
+          <li><strong>子どもと何を話せばいいか分からない</strong><span>「今日いちばん笑ったことは？」と聞いてみる。答えは、途中で止めずに聞いてみる。</span></li>
+          <li><strong>つい、すぐ怒ってしまう</strong><span>怒りそうになったら、少し離れて水を飲む。言いすぎた日は「さっきは言いすぎた、ごめんね」で大丈夫です。</span></li>
+          <li><strong>休みの日に何をして遊べばいいか分からない</strong><span>「何して遊びたい？」と子どもに選んでもらう。決まらない日は、今日は見送っても大丈夫です。</span></li>
         </ul>
         <ol className="guide-steps">
-          <li><span className="guide-num">1</span><strong>診断で気づく</strong><p>7問の診断で、自分の「当たり前」に気づく。</p></li>
-          <li><span className="guide-num">2</span><strong>子どもと話す・いっしょに作る</strong><p>話したり、ものづくりをしたりして、つながり直す。</p></li>
-          <li><span className="guide-num">3</span><strong>また見直す</strong><p>家族に合わせて、父親としての当たり前を更新する。</p></li>
+          <li><span className="guide-num">1</span><strong>診断で気づく</strong><p>7問の診断で、自分の「当たり前」に気づいてみる。</p></li>
+          <li><span className="guide-num">2</span><strong>子どもと話す・いっしょに作る</strong><p>話したり、いっしょに作ったり。頼る日、手を抜く日があっても大丈夫です。</p></li>
+          <li><span className="guide-num">3</span><strong>また見直す</strong><p>今の自分と今の家族に合う選び方を、また選び直す。</p></li>
         </ol>
         <div className="guide-cards">
           <a href="#diagnosis"><span>まず試す</span><strong>父親OS診断</strong><small>7問・約3分 →</small></a>
@@ -89,7 +89,7 @@ export default function Home() {
 
       <section className="definition section-shell" id="father-os" aria-labelledby="definition-title">
         <p className="section-number">01 / FATHER OS</p>
-        <h2 id="definition-title">父親OSとは、<br />父親として持っている<br className="mobile-only" />「当たり前」。</h2>
+        <h2 id="definition-title">父親OSとは、<br />父親として持っている<br />「当たり前」。</h2>
         <p className="lead-copy">普段はあまり意識していなくても、<br />自分の判断や反応の土台になっているもの。<br />この活動では、それを「父親OS」と呼んでいます。</p>
         <div className="os-orbit" aria-label="父親OSを構成する要素">
           <strong>父親OS</strong><div>{fatherOsParts.map((part) => <span key={part}>{part}</span>)}</div>
@@ -215,7 +215,7 @@ export default function Home() {
 
 
       <section className="diagnosis section-shell" id="diagnosis" aria-labelledby="diagnosis-title">
-        <p className="section-number">11 / SELF OBSERVATION</p><h2 id="diagnosis-title">今の自分の「当たり前」を、<br />少し見てみる。</h2><p>良い父親・悪い父親を判定するものではありません。<br />人格を決めるものでもありません。</p><p>今の自分の反応や考え方を、<br />一度外から眺めるための自己理解ツールです。</p><p>診断の結果の続きは、LINEに登録すると届きます。登録しなくても大丈夫です。その場合は、今日すること1つだけ決めてみてください。たとえば「今日いちばん笑ったことを聞く」でも十分です。</p><a className="diagnosis-button" href="https://sensational-faloodeh-692d06.netlify.app/" target="_blank" rel="noreferrer">父親OS診断を試す <span aria-hidden="true">↗</span></a>
+        <p className="section-number">11 / SELF OBSERVATION</p><h2 id="diagnosis-title">今の自分の「当たり前」を、<br />少し見てみる。</h2><p>7問・約3分。良い父親・悪い父親を判定するものではありません。診断の結果の続きは、LINEに登録すると届きます。登録しなくても大丈夫です。</p><a className="diagnosis-button" href="https://sensational-faloodeh-692d06.netlify.app/" target="_blank" rel="noreferrer">7問の診断を始める <span aria-hidden="true">↗</span></a><p>今の自分の反応や考え方を、一度外から眺めるための自己理解ツールです。登録しない場合は、今日すること1つだけ決めてみてください。たとえば「今日いちばん笑ったことを聞く」でも十分です。</p>
       </section>
 
       <section className="closing" aria-labelledby="closing-title">
