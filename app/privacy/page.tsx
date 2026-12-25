@@ -13,7 +13,7 @@ export const metadata = {
 
 export default function PrivacyPage() {
   return (
-    <main className="section-shell" style={{ maxWidth: 760, margin: "0 auto", padding: "64px 20px", lineHeight: 1.9 }}>
+    <main className="section-shell privacy" style={{ maxWidth: 760, margin: "0 auto", padding: "64px 20px", lineHeight: 1.9 }}>
       <h1>プライバシーポリシー</h1>
       <p>father-os.com（以下「本サイト」）は、はらはた敏之が運営しています。本サイトでの情報の取り扱いは、次のとおりです。</p>
       <h2>アクセス解析について</h2>
@@ -23,7 +23,8 @@ export default function PrivacyPage() {
       <h2>外部サイトへのリンクについて</h2>
       <p>本サイトからリンクしている外部サイト（note、Substack、各種SNS、電子書籍の販売ページなど）での情報の取り扱いは、各サイトのプライバシーポリシーをご確認ください。</p>
       <h2>お問い合わせ</h2>
-      <p>本サイトに関するお問い合わせは、<a href="https://forms.gle/6SGdRtHH89pzovg1A" target="_blank" rel="noreferrer">お問い合わせフォーム</a>からご連絡ください。</p>
+      <p>本サイトについてのご質問は、こちらからお寄せください。</p>
+      <p><a href="https://forms.gle/6SGdRtHH89pzovg1A" target="_blank" rel="noreferrer">お問い合わせフォーム（別タブ）</a></p>
       <p style={{ marginTop: 40 }}><a href="/">← トップへ戻る</a></p>
     </main>
   );

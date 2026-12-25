@@ -1,3 +1,5 @@
+import DiagnosisEvents from "./diagnosis-events";
+
 const fatherOsParts = ["考え方", "判断", "反応", "父親像"];
 const asset = (path: string) => path;
 
@@ -22,28 +24,33 @@ const books = [
   ["03", "父親OS", "なぜ、父親は完成しないのか", "3つの“やめた”が家庭を柔らかくする", "https://amzn.asia/d/0gWQ0nle"],
 ];
 
+const readingLinks = [
+  ["note", "https://note.com/toshi_chokatsu"],
+  ["Substack", "https://open.substack.com/pub/harahatatoshiyuki"],
+];
+
 const socialLinks = [
   ["Instagram", "https://www.instagram.com/toshi_chokatsu/"],
   ["YouTube", "https://youtube.com/@toshi-fatheros"],
   ["TikTok", "https://www.tiktok.com/@toshi_plamake2"],
   ["X", "https://x.com/toshi_chokatsu2"],
-  ["note", "https://note.com/toshi_chokatsu"],
-  ["Substack", "https://open.substack.com/pub/harahatatoshiyuki"],
+  ...readingLinks,
   ["Facebook", "https://www.facebook.com/share/1ZopbGDAYW/?mibextid=wwXIfr"],
 ];
 
 export default function Home() {
   return (
     <main id="top">
+      <DiagnosisEvents />
       <header className="site-header">
         <a className="site-brand" href="#top" aria-label="ページの先頭へ">はらはた敏之<span>｜父親OS</span></a>
         <nav className="desktop-nav" aria-label="メインナビゲーション">
-          <a href="#father-os">父親OSとは</a><a href="#making">ものづくり</a><a href="#profile">プロフィール</a><a href="#books">書籍</a><a className="nav-diagnosis" href="#diagnosis">父親OS診断</a>
+          <a href="#father-os">父親OSとは</a><a href="#making">ものづくり</a><a href="#profile">プロフィール</a><a href="#books">書籍</a><a className="nav-diagnosis" href="#diagnosis" data-diagnosis-entry="nav">父親OS診断</a>
         </nav>
         <details className="menu">
           <summary>メニュー</summary>
           <nav aria-label="メインメニュー">
-            <a href="#father-os">父親OSとは</a><a href="#making">ものづくり</a><a href="#profile">プロフィール</a><a href="#books">書籍・コンテンツ</a><a href="#diagnosis">父親OS診断</a>
+            <a href="#father-os">父親OSとは</a><a href="#making">ものづくり</a><a href="#profile">プロフィール</a><a href="#books">書籍・コンテンツ</a><a href="#diagnosis" data-diagnosis-entry="menu">父親OS診断</a>
           </nav>
         </details>
       </header>
@@ -51,11 +58,14 @@ export default function Home() {
       <section className="hero section-shell" aria-labelledby="hero-title">
         <div className="hero-content">
           <p className="eyebrow">FATHER OS / QUIET UPDATE</p>
-          <h1 id="hero-title"><span>父親は完成しない。</span><br /><span>だからこそ、更新できる。</span></h1>
+          <h1 id="hero-title">父親は完成しない。<br />だからこそ、<span>更新できる。</span></h1>
           <p className="hero-subcopy"><span className="phrase">子どもの話を聞くと、</span><span className="phrase">つい答えを出したくなる。</span><br /><span className="phrase">そんな自分の「当たり前」に、</span><span className="phrase">気づくところから。</span></p>
           <p className="hero-plain"><span className="phrase">家族と、もっと仲良くなりたいお父さんへ。</span><br /><span className="phrase">考え方と、親子ものづくりのサイトです。</span></p>
+          <div className="hero-actions">
+            <a className="scroll-link" href="#father-os">父親OSとは？ <span aria-hidden="true">↓</span></a>
+            <a className="hero-diagnosis" href="#diagnosis" data-diagnosis-entry="hero">今の自分に気づく、7問の診断</a>
+          </div>
           <p className="hero-note">正解はありません。今の家族に合う選び方を、少しずつ見つけていく活動です。</p>
-          <div className="hero-actions"><a className="scroll-link" href="#father-os">父親OSとは？ <span aria-hidden="true">↓</span></a><a className="hero-diagnosis" href="#diagnosis">診断の説明を見る</a></div>
         </div>
         <div className="hero-marker" aria-hidden="true"><span>01</span><i /></div>
       </section>
@@ -71,13 +81,21 @@ export default function Home() {
         </ul>
         <ol className="guide-steps">
           <li><span className="guide-num">1</span><strong>診断で気づく</strong><p>7問の診断で、自分の「当たり前」に気づいてみる。</p></li>
-          <li><span className="guide-num">2</span><strong>子どもと話す・いっしょに作る</strong><p>話したり、いっしょに作ったり。頼る日、手を抜く日があっても大丈夫です。</p></li>
+          <li><span className="guide-num">2</span><strong>子どもと話す・<wbr />いっしょに作る</strong><p>話したり、いっしょに作ったり。頼る日、手を抜く日があっても大丈夫です。</p></li>
           <li><span className="guide-num">3</span><strong>また見直す</strong><p>今の自分と今の家族に合う選び方を、また選び直す。</p></li>
         </ol>
         <div className="guide-cards">
-          <a href="#diagnosis"><span>まず試す</span><strong>父親OS診断</strong><small>7問・約3分 →</small></a>
-          <a href="#books"><span>考え方を読む</span><strong>電子書籍</strong><small>13冊 →</small></a>
-          <a href="#social"><span>日々の読みもの</span><strong>note・Substack</strong><small>発信を見る →</small></a>
+          <a href="#diagnosis" data-diagnosis-entry="card"><span>まず試す</span><strong>父親OS診断</strong><small>7問・約3分 →</small></a>
+          <a href="#books"><span>考え方を読む</span><strong>電子書籍</strong><small>はじめに読む3冊 →</small></a>
+          <div className="reading-card">
+            <span>日々の読みもの</span>
+            <strong>記事を読む</strong>
+            <div className="reading-links">
+              {readingLinks.map(([label, href]) => (
+                <a key={label} href={href} target="_blank" rel="noreferrer">{label} ↗</a>
+              ))}
+            </div>
+          </div>
         </div>
         <p className="guide-note">ものづくりは、子どもの絵を形にすることから。3Dプリンターがなくても、木や紙の工作から始められます。小さな子は、隣で見ているところからで大丈夫です。話したくない日、作りたくない日は、子どもが断っても大丈夫です。子どもの絵や話を発信に使うときは、先に本人にも聞いてみてください。</p>
       </section>
@@ -90,16 +108,16 @@ export default function Home() {
       <section className="definition section-shell" id="father-os" aria-labelledby="definition-title">
         <p className="section-number">01 / FATHER OS</p>
         <h2 id="definition-title">父親OSとは、<br />父親として持っている<br />「当たり前」。</h2>
-        <p className="lead-copy">普段はあまり意識していなくても、<br />自分の判断や反応の土台になっているもの。<br />この活動では、それを「父親OS」と呼んでいます。</p>
+        <p className="lead-copy">普段はあまり意識していなくても、<br />自分の判断や反応の土台になっているもの。<br />この活動では、それを<span className="brand-name">「父親OS」</span>と呼んでいます。</p>
         <div className="os-orbit" aria-label="父親OSを構成する要素">
           <strong>父親OS</strong><div>{fatherOsParts.map((part) => <span key={part}>{part}</span>)}</div>
         </div>
-        <p className="framework-note">※「父親OS」は医学的・心理学的な診断名ではありません。父親としての自分を見つめるために用いている独自の自己観察フレームです。</p>
+        <p className="framework-note">※<span className="brand-name">「父親OS」</span>は医学的・心理学的な診断名ではありません。父親としての自分を見つめるために用いている独自の自己観察フレームです。</p>
       </section>
 
       <section className="assumptions section-shell" aria-labelledby="assumptions-title">
         <p className="section-number">02 / OUR ASSUMPTIONS</p>
-        <h2 id="assumptions-title">こんな「当たり前」も、<br />父親OSの一部かもしれません。</h2>
+        <h2 id="assumptions-title">こんな「当たり前」も、<br />父親OSの一部<br className="mobile-only" />かもしれません。</h2>
         <div className="assumption-grid">{assumptions.map(([number, title, body]) => <article className="assumption-card" key={number}><span>{number}</span><h3>{title}</h3><p>{body}</p></article>)}</div>
       </section>
 
@@ -183,7 +201,7 @@ export default function Home() {
       </section>
 
       <section className="child-idea section-shell" aria-labelledby="child-idea-title">
-        <p className="section-number">07 / FROM IDEA TO SHAPE</p><h2 id="child-idea-title">子どもの「作りたい」を、<br />形にする。</h2>
+        <p className="section-number">07 / FROM IDEA TO SHAPE</p><h2 id="child-idea-title">子どもの<br className="mobile-only" />「作りたい」を、<br />形にする。</h2>
         <div className="idea-flow">
           <figure><img src={asset("/cat-drawing.webp")} alt="子どもが描き、色を塗った白い猫の作品" width="675" height="900" loading="lazy" /><figcaption><span>01</span><strong>子どもの猫の絵</strong><p>「これ、作ってみたい」という最初のひらめき。</p></figcaption></figure>
           <i aria-hidden="true">→</i>
@@ -192,30 +210,43 @@ export default function Home() {
           <figure><img src={asset("/cat-3d.webp")} alt="子どもの絵をもとに制作した立体の猫作品" width="900" height="900" loading="lazy" /><figcaption><span>03</span><strong>3D化した猫の作品</strong><p>試しながら、手で触れられる形へ。</p></figcaption></figure>
         </div>
         <p className="idea-copy">絵を描く。一緒に考える。形にしてみる。<br />この活動では、完成品だけではなく、そこまでの時間も親子との接続の一つとして捉えています。</p>
-        <div className="tool-note"><h3>主役は、3Dプリンターではありません。</h3><p>大切なのは、一緒に考え、一緒につくる時間です。</p><ol>{makingSteps.map((step, index) => <li key={step}><span>{String(index + 1).padStart(2, "0")}</span>{step}</li>)}</ol></div>
+        <div className="tool-note"><h3>主役は、<wbr />3Dプリンターでは<wbr />ありません。</h3><p>大切なのは、一緒に考え、一緒につくる時間です。</p><ol>{makingSteps.map((step, index) => <li key={step}><span>{String(index + 1).padStart(2, "0")}</span>{step}</li>)}</ol></div>
       </section>
 
       <section className="profile section-shell" id="profile" aria-labelledby="profile-title">
         <div className="profile-image"><img src={asset("/profile-harahata.webp")} alt="はらはた敏之のプロフィール写真" width="933" height="1400" loading="lazy" /></div>
-        <div className="profile-copy"><p className="section-number">08 / PROFILE</p><h2 id="profile-title">はらはた敏之</h2><p className="profile-intro">製造業の現場でものづくりに携わりながら、<br />「父親OS」という考え方を発信しています。</p>
+        <div className="profile-copy"><p className="section-number">08 / PROFILE</p><h2 id="profile-title">はらはた敏之</h2><p className="profile-intro">製造業の現場でものづくりに携わりながら、<br /><span className="brand-name">「父親OS」</span>という考え方を発信しています。</p>
           <div className="profile-stats"><div><strong>20年以上</strong><span>ものづくり経験</span></div><div><strong>電子書籍13冊</strong><span>執筆・出版</span></div><div><strong>親子</strong><span>3Dプリンター活動</span></div><div><strong>SNS・note・Substack</strong><span>継続発信</span></div></div>
-          <blockquote>考える。<br />試す。<br />確認する。<br />見直す。</blockquote><p>私がものづくりの現場で繰り返してきたこの感覚を、父親という役割にも重ねています。</p><p>一度決めた形を守り続けるのではなく、状況を見ながら更新する。父親も、それでいいのではないか。</p><p>その考えから整理してきたのが、「父親OS」です。</p>
+          <blockquote>考える。<br />試す。<br />確認する。<br />見直す。</blockquote><p>私がものづくりの現場で繰り返してきたこの感覚を、父親という役割にも重ねています。</p><p>一度決めた形を守り続けるのではなく、状況を見ながら更新する。父親も、それでいいのではないか。</p><p>その考えから整理してきたのが、<span className="brand-name">「父親OS」</span>です。</p>
         </div>
       </section>
 
       <section className="father-image" aria-labelledby="father-image-title">
-        <p className="section-number">09 / THE FATHER I VALUE</p><h2 id="father-image-title">目指すのは、<br />完璧な父親ではありません。</h2><div><p>困ったときに話しかけられる。</p><p>分からないときに一緒に考えられる。</p><p>失敗しても、また話せる。</p></div><strong>安心や信頼が少しずつ積み重なった結果として、<br />自然と家族に頼られる父親。</strong>
+        <p className="section-number">09 / THE FATHER I VALUE</p><h2 id="father-image-title">目指すのは、<br />完璧な父親では<br className="mobile-only" />ありません。</h2><div><p>困ったときに話しかけられる。</p><p>分からないときに一緒に考えられる。</p><p>失敗しても、また話せる。</p></div><strong>安心や信頼が少しずつ積み重なった結果として、<br />自然と家族に頼られる父親。</strong>
       </section>
 
       <section className="books section-shell" id="books" aria-labelledby="books-title">
         <div className="books-heading"><div><p className="section-number">10 / BOOKS</p><h2 id="books-title">父親OSを、<br />もう少し深く知る。</h2></div><p><strong>13</strong><span>電子書籍<br />執筆・出版</span></p></div>
+        <p className="books-intro">出版した13冊から、3冊をご紹介します。</p>
         <div className="book-grid">{books.map(([number, label, title, subtitle, href]) => <a className="book-card" href={href} target="_blank" rel="noreferrer" key={number}><div><span>{label}</span><span>{number}</span></div><h3>{title}</h3><p>{subtitle}</p><small>Amazonで見る ↗</small></a>)}</div>
         <p className="books-note">父親OS、家族、親子ものづくりなど、日々考えてきたことを本として形にしています。</p>
       </section>
 
 
       <section className="diagnosis section-shell" id="diagnosis" aria-labelledby="diagnosis-title">
-        <p className="section-number">11 / SELF OBSERVATION</p><h2 id="diagnosis-title">今の自分の「当たり前」を、<br />少し見てみる。</h2><p>7問・約3分。良い父親・悪い父親を判定するものではありません。診断の結果の続きは、LINEに登録すると届きます。登録しなくても大丈夫です。</p><a className="diagnosis-button" href="https://sensational-faloodeh-692d06.netlify.app/" target="_blank" rel="noreferrer">7問の診断を始める <span aria-hidden="true">↗</span></a><p>今の自分の反応や考え方を、一度外から眺めるための自己理解ツールです。登録しない場合は、今日すること1つだけ決めてみてください。たとえば「今日いちばん笑ったことを聞く」でも十分です。</p>
+        <p className="section-number">11 / SELF OBSERVATION</p>
+        <h2 id="diagnosis-title">今の自分の<br className="mobile-only" />「当たり前」を、<br />少し見てみる。</h2>
+        <p className="diagnosis-summary">
+          <strong>7問・約3分</strong>
+          点数をつけるものではありません。
+        </p>
+        <p id="diagnosis-line">診断の結果の続きは、LINEに登録すると届きます。登録しなくても大丈夫です。</p>
+        <a className="diagnosis-button" href="https://sensational-faloodeh-692d06.netlify.app/" target="_blank" rel="noreferrer" aria-describedby="diagnosis-line">
+          7問の診断を始める<span aria-hidden="true">↗</span>
+        </a>
+        <p>今の自分の反応や考え方を、<br />一度外から眺めるための自己理解ツールです。</p>
+        <p>良い父親・悪い父親を判定するものではありません。<br />人格を決めるものでもありません。</p>
+        <p>たとえば、余裕のある日に「今日いちばん笑ったことは？」と聞いてみる。今は気づくだけでも大丈夫です。</p>
       </section>
 
       <section className="closing" aria-labelledby="closing-title">
@@ -225,7 +256,11 @@ export default function Home() {
       <footer id="social">
         <div className="footer-brand"><strong>はらはた敏之</strong><p>ものづくりを通して、父親を家族と再接続する。</p></div>
         <nav aria-label="SNSリンク">{socialLinks.map(([label, href]) => <a href={href} target="_blank" rel="noreferrer" key={label}>{label}</a>)}</nav>
-        <div className="footer-meta"><a href="https://forms.gle/6SGdRtHH89pzovg1A" target="_blank" rel="noreferrer">お問い合わせ</a><a href="/privacy/">プライバシーポリシー</a><small>© 2026 TOSHIYUKI HARAHATA</small></div>
+        <div className="footer-meta">
+          <a href="https://forms.gle/6SGdRtHH89pzovg1A" target="_blank" rel="noreferrer">お問い合わせ（別タブで開きます）</a>
+          <a href="/privacy/">プライバシーポリシー</a>
+          <small>© 2026 TOSHIYUKI HARAHATA</small>
+        </div>
       </footer>
     </main>
   );
