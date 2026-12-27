@@ -735,7 +735,24 @@ function blank(){
   const a={id:uid(),title:'第一章',body:''};
   return {sample:false,meta:{id:uid(),title:'無題の本',kana:'',author:'はらはた敏之',publisher:'',date:today(),edition:'初版',series:'',volume:'',rights:'',mode:'v',indent:true,fsCh:1.5,fsSub:1.2,fsSub2:1.05,autoTcy:2,latin:'side',fontBody:'mincho',fontHead:'gothic',pvSize:18},cover:null,images:{},chapters:[a],current:a.id};
 }
-function load(){try{const s=localStorage.getItem(KEY);if(!s)return null;const o=JSON.parse(s);if(o&&o.chapters&&o.chapters.length)return o;}catch(e){}return null}
+function readManuscript(o){
+  const obj=x=>!!x&&typeof x==='object'&&!Array.isArray(x);
+  const image=x=>obj(x)&&typeof x.mime==='string'&&typeof x.data==='string'&&x.data.startsWith('data:image/');
+  if(!obj(o)||!obj(o.meta)||typeof o.meta.id!=='string'||!o.meta.id||
+     !Array.isArray(o.chapters)||!o.chapters.length||
+     o.chapters.some(c=>!obj(c)||typeof c.id!=='string'||!c.id||typeof c.body!=='string'||typeof c.title!=='string')||
+     new Set(o.chapters.map(c=>c.id)).size!==o.chapters.length||
+     (o.images!=null&&(!obj(o.images)||!Object.values(o.images).every(image)))||
+     (o.cover!=null&&!image(o.cover)))throw Error('本工房の原稿ファイル（.json）ではないようです');
+  if(!o.chapters.some(c=>c.id===o.current))o.current=o.chapters[0].id;
+  o.images=o.images||{};
+  return o;
+}
+let unreadable=false;
+function load(){
+  try{const s=localStorage.getItem(KEY);return s===null?null:readManuscript(JSON.parse(s))}
+  catch(e){unreadable=true;$('#stSaved').textContent='元の原稿が読めないため自動保存を停止しました。原稿ファイルを保存してください';return null}
+}
 let state=load()||sample();
 state.images=state.images||{};
 let pvView='ch';
@@ -1122,15 +1139,21 @@ function describeExport(){
 let saveT;
 function scheduleSave(){
   clearTimeout(saveT);$('#stSaved').textContent='保存中…';
-  saveT=setTimeout(()=>{
+  saveT=setTimeout(flushSave,600);
+}
+function flushSave(){
+    if(!saveT)return;
+    clearTimeout(saveT);saveT=null;
+    if(unreadable){$('#stSaved').textContent='自動保存を停止中です。原稿ファイルを保存してください';return}
     const base=idbOK?Object.assign({},state,{images:undefined}):state;
     try{localStorage.setItem(KEY,JSON.stringify(base));$('#stSaved').textContent='この端末に自動保存済み'}
     catch(e){
       try{const s=Object.assign({},base,{cover:null,images:undefined});localStorage.setItem(KEY,JSON.stringify(s));$('#stSaved').textContent=(idbOK?'自動保存済み（表紙画像は除く）':'自動保存済み（画像は除く。原稿ファイルを保存してください）')}
       catch(e2){$('#stSaved').textContent='自動保存できません。原稿ファイルを保存してください'}
     }
-  },600);
 }
+window.addEventListener('pagehide',flushSave);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')flushSave()});
 
 /* ---------- counts ---------- */
 function countChars(t){
@@ -2096,9 +2119,8 @@ $('#openFile').onchange=async e=>{const f=e.target.files[0];e.target.value='';if
   const button=$('#openBtn');button.disabled=true;button.querySelector('.button-label').textContent='読み込み中…';
   try{
     if(/\.json$/i.test(f.name)){
-      const o=JSON.parse(await f.text());
-      if(!o.meta||!Array.isArray(o.chapters)||!o.chapters.length||o.chapters.some(c=>typeof c.id!=='string'||typeof c.body!=='string'))throw new Error('本工房の原稿ファイル（.json）ではないようです');
-      o.sample=false;if(!o.chapters.find(c=>c.id===o.current))o.current=o.chapters[0].id;o.images=o.images||{};state=o;
+      const o=readManuscript(JSON.parse(await f.text()));
+      o.sample=false;state=o;
       Object.keys(o.images).forEach(k=>storeImage(k,o.images[k]));scheduleSave();renderAll();showImportMessage('本工房の原稿を開きました');return;
     }
     const ctx=importContext(),r=await importManuscript(f,ctx);
@@ -2125,8 +2147,9 @@ renderAll();
 // 古い自動保存（画像が state に入っている）を IndexedDB へ移し、保存済みの画像を読み込む
 if(idbOK){
   Object.keys(state.images).forEach(k=>storeImage(k,state.images[k]));
-  idb.book(state.meta.id).then(o=>{Object.keys(o).forEach(k=>{if(!state.images[k])state.images[k]=o[k]});schedulePreview()})
-    .catch(()=>{idbOK=false;scheduleSave()});
+  const openedBook=state;
+  idb.book(state.meta.id).then(o=>{if(state!==openedBook)return;Object.keys(o).forEach(k=>{if(!state.images[k])state.images[k]=o[k]});schedulePreview()})
+    .catch(()=>{if(state!==openedBook)return;idbOK=false;scheduleSave()});
 }
 })();
 </script>
