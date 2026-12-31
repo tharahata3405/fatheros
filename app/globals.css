@@ -1422,3 +1422,14 @@ h2 { font-size: clamp(35px, 4.1vw, 52px); }
     background-position: 78% center;
   }
 }
+
+/* Works entrances (2026-12-31) */
+.works-lead { margin-top: 22px; font-size: 17.5px; line-height: 1.95; color: var(--ink-soft); max-width: 720px; }
+.works-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 34px; }
+.works-cards p { margin-top: 2px; color: var(--muted); font-size: 15.5px; line-height: 1.85; }
+@media (max-width: 1080px) {
+  .works-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .works-cards { grid-template-columns: minmax(0, 1fr); }
+}

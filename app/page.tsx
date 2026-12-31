@@ -221,6 +221,27 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="works section-shell" id="works" aria-labelledby="works-title">
+        <p className="section-number">WORKS</p>
+        <h2 id="works-title">形にしてきたもの</h2>
+        <p className="works-lead">考えて、試して、少しずつ形にしてきたものです。</p>
+        <div className="guide-cards works-cards">
+          <a href="#books"><span>考え方を読む</span><strong>電子書籍</strong><p>父親OSや親子ものづくりを、まとまった形で読めます。</p><small>はじめに読む3冊 →</small></a>
+          <a href="#diagnosis" data-diagnosis-entry="works"><span>まず試す</span><strong>父親OS診断</strong><p>今の自分の「当たり前」を、少し眺められます。</p><small>7問・約3分 →</small></a>
+          <div className="reading-card">
+            <span>日々の読みもの</span>
+            <strong>note・Substack</strong>
+            <p>日々の気づきや、選び直したことを文章にしています。</p>
+            <div className="reading-links">
+              {readingLinks.map(([label, href]) => (
+                <a key={label} href={href} target="_blank" rel="noreferrer">{label} ↗</a>
+              ))}
+            </div>
+          </div>
+          <a href="https://muse.ai/s/magisisutemunituite-pxx6wxkelpxabxn/ilsf_yPJ1iczrU31ppC0dGYzSid9dHF9-62BZjTSUlo" target="_blank" rel="noreferrer"><span>決める前に</span><strong>MAGI</strong><p>決める前に、見落としを探すための話し合いの仕組みです。</p><small>MAGIについて ↗</small></a>
+        </div>
+      </section>
+
       <section className="father-image" aria-labelledby="father-image-title">
         <p className="section-number">09 / THE FATHER I VALUE</p><h2 id="father-image-title">目指すのは、<br />完璧な父親では<br className="mobile-only" />ありません。</h2><div><p>困ったときに話しかけられる。</p><p>分からないときに一緒に考えられる。</p><p>失敗しても、また話せる。</p></div><strong>安心や信頼が少しずつ積み重なった結果として、<br />自然と家族に頼られる父親。</strong>
       </section>
